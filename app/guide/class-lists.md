@@ -21,7 +21,7 @@ Uploading class lists:
 > [!NOTE]
 > When you upload a class list, Mavis only updates parent contact details for the children on that list. If a child has siblings, their parent contact details will not be updated. Each child's parent contact details are stored and updated separately.
 
-Make sure you upload class lists separately for each school. Each school can only have one class list.
+Make sure you upload class lists separately for each school.
 
 Before uploading a class list, read:
 
