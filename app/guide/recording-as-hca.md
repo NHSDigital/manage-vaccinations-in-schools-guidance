@@ -1,5 +1,5 @@
 ---
-title: Recording flu vaccinations as a healthcare assistant
+title: Recording vaccinations as a healthcare assistant
 theme: Recording vaccinations
 order: 49
 eleventyComputed:
