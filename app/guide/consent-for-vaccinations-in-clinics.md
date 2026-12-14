@@ -6,7 +6,7 @@ order: 70
 
 [[toc]]
 
-When a parent completes the clinic booking form, they must consent to the vaccinations they want their child to have. 
+When a parent completes the clinic booking form, they must consent to the vaccinations they want their child to have, and answer the health questions. 
 
 ![Screenshot of consent question.](/assets/images/clinics-do-you-consent.png)
 
