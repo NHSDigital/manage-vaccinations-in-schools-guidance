@@ -14,11 +14,13 @@ If you’re a healthcare assistant (HCA), only children who have had a PSD added
 1. Go to the relevant session in Mavis.
 2. Go to the **Record vaccinations** tab.
 
-You’ll see a list of all children who have had a PSD added by a prescriber and are ready to be vaccinated. The vaccination method is shown clearly as nasal spray. You can record nasal spray vaccinations for these children.
+You’ll see a list of all children who have had a PSD added by a prescriber and are ready to be vaccinated.
 
 For more on how to record vaccinations in Mavis, see [Recording a vaccination or non-vaccination](recording-vaccinations.md)
 
 ## Under a vaccine group direction (VGD)
+
+You can only use a VGD for flu vaccinations (nasal spray or injection).
 
 All the children who are ready to vaccinate will appear in the Record vaccinations area of Mavis.
 
