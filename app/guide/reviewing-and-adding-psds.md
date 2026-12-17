@@ -23,7 +23,7 @@ To see which children in a session have, or do not have, a PSD:
    - children who have had a PSD added to their record
    - children without a PSD
 
-![Screenshot of vaccination protocols section.](/assets/images/review-psds.png)
+![Screenshot of Review PSDs page.](/assets/images/review-psds.png)
 
 ## Adding PSDs in bulk
 
@@ -39,7 +39,7 @@ To add PSDs in bulk to these children:
 1. Select **Add new PSDs**.
 2. On the confirmation page, select **Yes, add PSDs** (or **No, return to session**).
 
-If you select Yes, the PSDs will be bulk-added for every programme with PSDs enabled in the session.
+If you select Yes, the PSDs will be bulk-added for every programme and vaccination method with PSDs enabled in the session.
 
 ## Adding PSDs during triage
 
@@ -47,7 +47,7 @@ Prescribers can also add PSDs to individual children during triage if they asses
 
 If PSDs are enabled for this session, after selecting that it’s safe to vaccinate a child, a prescriber will see the option to add a PSD.
 
-![Screenshot of vaccination protocols section.](/assets/images/update-triage.png)
+![Screenshot of update triage outcome page with PSD options.](/assets/images/update-triage.png)
 
 ## If a child’s consent or triage status changes
 
