@@ -42,11 +42,11 @@ In addition to the roles listed above, the following activities can be assigned 
 This enables healthcare assistants to record vaccinations when giving:
 
 - nasal and injected flu vaccine under a vaccine group direction (VGD) (they need to record which nurse identified and pre-screened the child)
-- nasal flu vaccine under a patient specific direction (PSD) (when a PSD has been added by a user with the independent prescribing activity code)
+- all vaccines under a patient specific direction (PSD) (when a PSD has been added by a user with the independent prescribing activity code)
 
 ### Independent prescribing (B0420)
 
-This enables users with prescribing duties to record PSDs for nasal flu. This activity code can be assigned independently or alongside the nurse role.
+This enables users with prescribing duties to record PSDs. This activity code can be assigned independently or alongside the nurse role.
 
 ### Superuser activities (B0062 and B1611)
 

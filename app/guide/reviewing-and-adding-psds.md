@@ -4,7 +4,7 @@ theme: Managing protocols and healthcare assistants
 order: 36
 ---
 
-Prescribers can add patient specific directions (PSDs) to named children in flu sessions so that healthcare assistants can give them the nasal spray vaccine.
+A prescriber can add PSDs in bulk to all the children in a session who meet the criteria for vaccination (consent is in place, there is no conflicting consent response, and triage is not needed) or they can add a PSD to an individual child during triage.
 
 Note that:
 
@@ -23,7 +23,7 @@ To see which children in a session have, or do not have, a PSD:
    - children who have had a PSD added to their record
    - children without a PSD
 
-![Screenshot of the session PSDs tab.](/assets/images/session-psds.png)
+![Screenshot of Review PSDs page.](/assets/images/review-psds.png)
 
 ## Adding PSDs in bulk
 
@@ -32,18 +32,22 @@ Prescribers can quickly add PSDs in bulk to children who meet the right criteria
 1. Go to the relevant session in Mavis.
 2. Go to the **PSDs** tab.
 
-A message at the top of the screen tells you how many children there are with consent for the nasal flu vaccine who do not require triage and do not yet have a PSD in place.
+A message at the top of the screen tells you how many children there are with consent, who do not require triage and do not yet have a PSD in place.
 
 To add PSDs in bulk to these children:
 
 1. Select **Add new PSDs**.
 2. On the confirmation page, select **Yes, add PSDs** (or **No, return to session**).
 
-If you select Yes, the PSDs will be bulk-added instantly.
+If you select Yes, the PSDs will be bulk-added for every programme and vaccination method with PSDs enabled in the session.
 
 ## Adding PSDs during triage
 
-Prescribers can also add PSDs to individual children during triage if they assess it’s safe for them to have the nasal spray vaccine.
+Prescribers can also add PSDs to individual children during triage if they assess it’s safe to vaccinate them.
+
+If PSDs are enabled for this session, after selecting that it’s safe to vaccinate a child, a prescriber will see the option to add a PSD.
+
+![Screenshot of update triage outcome page with PSD options.](/assets/images/update-triage.png)
 
 ## If a child’s consent or triage status changes
 
@@ -52,5 +56,3 @@ If a child has a PSD in place, Mavis will automatically remove it if:
 - a parent withdraws their consent for the child to be vaccinated
 - a new consent response indicates triage is needed
 - a nurse updates the child’s triage status to ‘Needs triage’
-
-A prescriber can add a new PSD once the child meets the criteria for vaccination (consent is in place, there is no conflicting consent response, and triage is not needed).

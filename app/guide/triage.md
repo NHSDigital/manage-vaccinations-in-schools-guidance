@@ -15,7 +15,7 @@ You can triage parents’ responses to health questions for each child in a scho
 
 5. Select the child whose record you want to triage.
 6. Review the parent’s answers to health questions.
-7. Use the radio buttons to indicate whether you think it’s safe to vaccinate the child. You can also add notes to a triage decision if needed.
+7. Select whether you think it’s safe to vaccinate the child or not, or to keep them in triage or delay vaccination. You can also add notes to a triage decision if needed.
 
 > [!NOTE]
 > When triaging for flu, you’ll be able to select if it’s safe to give the nasal spray vaccine or the injected vaccine. Mavis will only display these options if the relevant consent has been given.
